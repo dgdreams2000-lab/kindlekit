@@ -1,0 +1,8 @@
+{
+  "name": "kindle-kit",
+  "version": "1.0.0",
+  "description": "A starter toolkit API serving useful utility data.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
